@@ -36,7 +36,7 @@ part that touches website code — the snippets live in `pixel/`.
 
 ## Step 3 — Create the campaign
 
-Reference video (SOP): TikTok Campaign Creation Loom (see `../README.md` resources).
+Reference video (SOP): TikTok Campaign Creation Loom (see `tiktok-ads-overview.md` resources).
 
 1. Open **Ads Manager** → **Campaign → Create**.
 2. **Objective:** for lead generation choose **Lead Generation** or **Website

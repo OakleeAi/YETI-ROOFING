@@ -7,8 +7,8 @@ the Ad Vault Boardroom "TikTok Ads Setup" SOP.
 
 | File | Purpose |
 |------|---------|
-| `RUNBOOK.md` | Step-by-step click-path for Business Center, Ad Account, Campaign, and Pixel. |
-| `CHECKLIST.md` | Pre-launch checklist to tick off before spending money. |
+| `tiktok-ads-runbook.md` | Step-by-step click-path for Business Center, Ad Account, Campaign, and Pixel. |
+| `tiktok-ads-checklist.md` | Pre-launch checklist to tick off before spending money. |
 | `pixel/tiktok-base-pixel.html` | Base TikTok Pixel snippet — paste into `<head>`, add your Pixel ID. |
 | `pixel/tiktok-events.js` | Roofing lead-gen event helpers (SubmitForm, Contact, etc.). |
 
@@ -26,7 +26,7 @@ the Ad Vault Boardroom "TikTok Ads Setup" SOP.
   and gives a launch checklist.
 - **Does not:** create the Business Center, log in, add payment, or verify email —
   those are interactive browser steps that a person must complete. Follow
-  `RUNBOOK.md` to do them.
+  `tiktok-ads-runbook.md` to do them.
 
 ## Optimization event
 
