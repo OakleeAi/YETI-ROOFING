@@ -1,21 +1,32 @@
 # Yeti Boardroom — Vault Index
 
-Single source of truth for Boardroom marketing docs and the TikTok ads setup kit.
+Single source of truth for Boardroom marketing docs (Ad Vault) and the TikTok
+ads setup kit.
 
 ## Boardroom Google Doc exports
 Source: https://docs.google.com/document/d/1vsRw5taDr3z7IxsqQ_DtyXRvwHcgpJRVWCiU435eSoU
+Full text preserved, links intact.
 
-| File | Tab | Status |
-|------|-----|--------|
-| `ad-scripts-roofing.md` | New Ad Scripts (roofing) | ⏳ pending Google Drive re-auth |
-| `tiktok-lead-form.md` | TikTok Lead Form | ⏳ pending Google Drive re-auth |
-| `peptide-fb-tracking.md` | Facebook Ad Tracking for Peptides | ⏳ pending Google Drive re-auth |
+| File | Source tab | Status |
+|------|-----------|--------|
+| `ad-scripts.md` | Ad Scripts (all verticals — Home Services/roofing incl.) | ✅ done |
+| `google-search-ads-sop.md` | Google Search Ads SOP | ✅ done |
+| `tiktok-ads-sop.md` | TikTok Ads SOP | ✅ done |
+| `lead-form-sop.md` | Facebook & TikTok Lead Form SOP | ✅ done |
+| `fb-pixel-tracking-and-compliance.md` | Facebook Pixel Tracking + Compliance 101 | ✅ done |
 
-## TikTok Ads setup kit
+> Note: the original request referenced an "Ad Scripts (roofing)", a "TikTok Lead
+> Form", and a "Facebook Ad Tracking for Peptides" tab. The delivered set is the
+> five files above (final scope). The ad-scripts file covers all verticals
+> including roofing; the lead-form file covers both Facebook and TikTok. The doc
+> contains **no peptides content** — that material is the Facebook Pixel Tracking
+> + Compliance doc, committed as `fb-pixel-tracking-and-compliance.md`.
+
+## TikTok Ads setup kit (derived operational docs)
 | File | Purpose |
 |------|---------|
 | `tiktok-ads-overview.md` | Overview, account info, optimization event. |
-| `tiktok-ads-runbook.md` | Step-by-step setup click-path. |
+| `tiktok-ads-runbook.md` | Step-by-step setup click-path (derived from `tiktok-ads-sop.md`). |
 | `tiktok-ads-checklist.md` | Pre-launch checklist. |
 | `pixel/tiktok-base-pixel.html` | Base TikTok Pixel snippet. |
 | `pixel/tiktok-events.js` | Roofing lead-gen event helpers. |
