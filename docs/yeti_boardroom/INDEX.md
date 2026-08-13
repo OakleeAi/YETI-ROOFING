@@ -1,7 +1,7 @@
 # Yeti Boardroom — Vault Index
 
-Single source of truth for Boardroom marketing docs (Ad Vault) and the TikTok
-ads setup kit.
+Single source of truth for Boardroom marketing docs (Ad Vault), the TikTok
+ads setup kit, and the Tigre lead-system replication standard.
 
 ## Boardroom Google Doc exports
 Source: https://docs.google.com/document/d/1vsRw5taDr3z7IxsqQ_DtyXRvwHcgpJRVWCiU435eSoU
@@ -30,3 +30,11 @@ Full text preserved, links intact.
 | `tiktok-ads-checklist.md` | Pre-launch checklist. |
 | `pixel/tiktok-base-pixel.html` | Base TikTok Pixel snippet. |
 | `pixel/tiktok-events.js` | Roofing lead-gen event helpers. |
+
+## Tigre client lead-system replication
+
+| File | Purpose | Status |
+|------|---------|--------|
+| [`../replication/MASTER_PROMPT.md`](../replication/MASTER_PROMPT.md) | Authoritative, industry-neutral command and acceptance standard for cloning the Yeti lead machine. | **Authoritative** |
+
+The master prompt supersedes any earlier local QUICKSTART or replication-kit draft.
