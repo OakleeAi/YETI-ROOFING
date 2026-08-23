@@ -31,6 +31,13 @@ Full text preserved, links intact.
 | `pixel/tiktok-base-pixel.html` | Base TikTok Pixel snippet. |
 | `pixel/tiktok-events.js` | Roofing lead-gen event helpers. |
 
+## Email sender DNS (tigretechnology.com)
+
+| File | Purpose |
+|------|---------|
+| `dns-email-sender-setup.md` | GoDaddy records required to verify `bookings@notify.tigretechnology.com`, verification steps, and the already-verified fallback senders. |
+| `scripts/check-email-dns.py` | Checks the required TXT/NS records from a container without `dig`; exits non-zero while any are missing. |
+
 ## Tigre client lead-system replication
 
 | File | Purpose | Status |
